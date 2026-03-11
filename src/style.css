@@ -1,9 +1,3 @@
 /* Import TailwindCSS */
 @import "tailwindcss";
 
-/* Diagnostic Styling 
-- Delete when live to world (production phase)
-*/
-* {
-  outline : 1px solid lightgray;
-}
