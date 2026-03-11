@@ -19,3 +19,7 @@
 - npm
 - Vite
 - Tailwind CSS
+
+## Credit
+- [Hyrule Compendium API](https://gadhagod.github.io/Hyrule-Compendium-API/#/)
+- [Icons from lucide.dev](https://lucide.dev/icons/)
